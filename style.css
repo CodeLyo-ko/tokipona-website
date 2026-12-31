@@ -1,0 +1,163 @@
+/* police, couleur du texte et couleur du fond pour tout le site */
+* {
+    font-family: Arial;
+    background-color: #002635;
+    color: #e6e6dc;
+}
+
+/* la page est centrée est limitée a 850px de largeur */
+html {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* la taille de la police est augmentée pour tout sauf les titres */
+p, th, td, input, button {
+    font-size: 1.2em;
+}
+
+/* couleur des barres horizontales */
+hr {
+    color: #517f8d;
+}
+
+/* la barre de navigation est en flexbox, et centrée */
+nav {
+    display: flex;
+    margin: 0px;
+    padding: 0px;
+    justify-content: center;
+}
+
+
+nav p {
+    display: block;
+    text-align: center;
+    padding: 15px;
+    margin: 0px;
+}
+
+/* la couleur des liens de pages quand la souris passe dessus */
+nav p:hover {
+    color: #00cccc;
+}
+
+/* la couleur du lien de la page active */
+nav p.active {
+    color: #00cccc;
+}
+
+/* les légendes des images de la page d'accueil sont centrées */
+figure {
+    text-align: center;
+}
+
+/* les images du sitelen pona sont mises plus petites et en blanc */
+section#lexique td img, li img {
+    height: 2em;
+    width: 2em;
+    background-color: transparent;
+    filter: invert(100%);
+}
+
+/* on ajoute une bordure aux tableaux et on centre le texte */
+#lexique table, #lexique th, #lexique td, #bilan table, #bilan th, #bilan td {
+    border: 1px solid #517f8d;
+    border-collapse: collapse;
+    padding: 5px;
+    text-align: center;
+}
+
+/* la couleur de fond des header */
+#lexique th, #bilan th {
+    background-color: #00384d;
+}
+
+/* la couleur quand on passe sur les liens hypertextes */
+a:hover {
+    color: #00cccc;
+
+}
+
+/* les images de l'activité 1 sont mises dans une flexbox */
+section#a1 ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    list-style-type: none;
+    padding: 0 0 2em 0;
+}
+
+section#a1 li {
+    padding: 10px;
+    margin: 0 1px;
+}
+
+section#a1 p {
+    text-align: center;
+}
+
+/* la bordure des images sélectionnées dans l'activité 1 */
+section#a1 .selected {
+    border: 1px solid #517f8d;
+    border-radius: 10px;
+    padding: 9px;
+}
+
+/* la bordure des réponses correctes dans l'activité 1 */
+section#a1 .true {
+    border: 1px solid #7fc06e;
+    border-radius: 10px;
+    padding: 9px;
+}
+
+/* la bordure des réponses fausses dans l'activité 1 */
+section#a1 .false {
+    border: 1px solid #c43061;
+    border-radius: 10px;
+    padding: 9px;
+}
+
+
+/* la couleur des boutons */
+button {
+    background-color: #00384d;
+}
+
+/* la couleur des messages d'erreurs */
+.warning {
+    color: #c43061;
+}
+
+/* la bordure et la couleur de fond des mots à sélectionner dans l'activité 2 */
+section#a2 span {
+    border: 1px solid #517f8d;
+    border-radius: 10px;
+    padding: 3px 5px;
+    margin: 2px;
+    background-color: #00384d;
+}
+
+/* la couleur des mots sélectionnés dans l'activité 2 */
+section#a2 .used {
+    background-color: transparent;
+    color: #517f8d;
+}
+
+/* la correction n'a pas de bordure dans l'activité 2 */
+section#a2 .correct span {
+    border: none;
+    background-color: transparent;
+    padding: 0 2px;
+    margin: 0;
+}
+
+/* la couleur des réponses correctes dans les activités 2 et 3 */
+section#a3 .true, section#a2 .true span {
+    color: #7fc06e;
+}
+
+/* la couleur des réponses fausses dans les activités 2 et 3 */
+section#a3 .false, section#a2 .false span {
+    color: #c43061;
+}

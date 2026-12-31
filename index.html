@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8"/>
+        <link rel="stylesheet" href="style.css"/>
+        <script type="text/javascript" src="jquery-4.0.0.js"></script>
+        <script type="text/javascript" src="script.js" async></script>
+
+        <title>Toki Pona</title>
+        <link rel="icon" type="image/svg" href="img/tokipona.svg"/>
+    </head>
+    <body>
+        <!-- barre de navigation -->
+        <header>
+            <nav>
+                <img src="img/tokipona.svg" height="50"/>
+                <p id="accueil">Accueil</p>
+                <p id="a1">Activité 1</p>
+                <p id="a2">Activité 2</p>
+                <p id="a3">Activité 3</p>
+                <p id="bilan">Bilan</p>
+                <p id="lexique">Lexique</p>
+                <p id="grammaire">Grammaire</p>
+            </nav>
+        </header>
+        <main>
+            <!-- page d'accueil -->
+            <section id="accueil">
+                <h1>Toki Pona </h1>
+                
+                <p>Le Toki Pona est une conlang (de l'anglais constructed language, langue construite), créée par Sonja Lang, qui se veut être une langue minimaliste, avec seulement 120 mots dans le lexique de base. Il y a cependant eu des additions, que ce soit par la créatrice ou par les utilisateurs, et les locuteurs utilisent en général autour des 130 mots.</p>
+                <hr>
+                <h2>Systèmes d'écritures</h2>
+                <p>Le Toki Pona a plusieurs systèmes d'écriture, et une langue des signes. Les systèmes d'écriture les plus utilisées sont celle qui utilise l'alphabet latin, et un système logographique appelé le sitelen pona. Il existe également le sitelen sitelen, ou sitelen suwi, un autre système logographique avec des glyphes plus complexes, inspiré de l'écriture maya, et des systèmes utilisant les emojis, utilisés sur internet.</p>
+                <table>
+                    <tr>
+                        <td>
+                            <figure>
+                                <img src="img/sitelenpona.png" height="100"/>
+                                <figcaption>sitelen pona</figcaption>
+                            </figure>
+                        </td>
+
+                        <td>
+                            <figure>
+                                <img src="img/sitelensitelen.jpg" height="150"/>
+                                <figcaption>sitelen sitelen</figcaption>
+                            </figure>
+                        </td>
+                    </tr>
+                </table>
+
+                <hr>
+                <h3>Funfact !</h3>
+                <p>Le mot kijetesantakalu (raton-laveur, mustélidés) était à l'origine créé en poisson d'avril : un mot beaucoup plus long et une définition beaucoup plus précise que le reste. Mais sa singularité l'a rendu populaire et il fait maintenant partie du lexique de base.</p>
+                
+
+            </section>
+
+            <!-- page de l'activité 1 -->
+            <section id="a1">
+                <h1>Activité 1</h1>
+
+                <h3>Cliquez sur le glyphe en Sitelen Pona correspondant au mot en Toki Pona.</h3>
+
+                <p>awen</p>
+                <ul>
+                    <li><img src="img/sp/tenpo.svg"/></li>
+                    <li class="correct"><img src="img/sp/awen.svg"/></li>
+                    <li><img src="img/sp/ni.svg"/></li>
+                    <li><img src="img/sp/tawa.svg"/></li>
+                </ul>
+                <hr>
+                <p>taso</p>
+                <ul>
+                    <li><img src="img/sp/en.svg"/></li>
+                    <li><img src="img/sp/wan.svg"/></li>
+                    <li class="correct"><img src="img/sp/taso.svg"/></li>
+                    <li><img src="img/sp/tu.svg"/></li>
+                </ul>
+                <hr>
+                <p>ante</p>
+                <ul>
+                    <li><img src="img/sp/e.svg"/></li>
+                    <li class="correct"><img src="img/sp/ante.svg"/></li>
+                    <li><img src="img/sp/ala.svg"/></li>
+                    <li><img src="img/sp/kipisi.svg"/></li>
+                </ul>
+                <hr>
+                <p>misikeke</p>
+                <ul>
+                    <li><img src="img/sp/musi.svg"/></li>
+                    <li><img src="img/sp/lawa.svg"/></li>
+                    <li><img src="img/sp/ko.svg"/></li>
+                    <li class="correct"><img src="img/sp/misikeke.svg"/></li>
+                </ul>
+                <hr>
+                <p>laso</p>
+                <ul>
+                    <li class="correct"><img src="img/sp/laso.svg"/></li>
+                    <li><img src="img/sp/loje.svg"/></li>
+                    <li><img src="img/sp/jelo.svg"/></li>
+                    <li><img src="img/sp/kule.svg"/></li>
+                </ul>
+
+                <button type="button">Résultats</button>
+            </section>
+
+            <!-- page de l'activité 2 -->
+            <section id="a2">
+                <h1>Activité 2</h1>
+
+                <h3>Remettez les mots dans le bon ordre pour former la phrase correspondante à la traduction.</h3>
+
+                <div>
+                <p>Je mange du pain.</p>
+                <p class="words"><span>e</span><span>mi</span><span>moku</span><span>pan</span></p>
+                <p class="answer"></p>
+                <button type="button" class="reset">Réinitialiser</button>
+                <p class="correct"><span>mi</span><span>moku</span><span>e</span><span>pan</span></p> 
+                </div>
+
+                <hr>
+                <div>
+                <p>Tu te déplace en voiture</p>
+                <p class="words"><span>kepeken</span><span>sina</span><span>tawa</span><span>tawa</span><span>tomo</span></p>
+                <p class="answer"></p>
+                <button type="button" class="reset">Réinitialiser</button>
+                <p class="correct"><span>sina</span><span>tawa</span><span>kepeken</span><span>tomo</span><span>tawa</span></p> 
+                </div>
+
+                <hr>
+                <div>
+                <p>L'homme est-il parti ?</p>
+                <p class="words"><span>ala</span><span>li</span><span>mije</span><span>tawa</span><span>tawa</span><span>weka</span></p>
+                <p class="answer"></p>
+                <button type="button" class="reset">Réinitialiser</button>
+                <p class="correct"><span>mije</span><span>li</span><span>tawa</span><span>ala</span><span>tawa</span><span>weka</span></p> 
+                </div>
+
+                <hr>
+                <div>
+                <p>Quelle taille fait la rivière ?</p>
+                <p class="words"><span>li</span><span>nasin</span><span>seme</span><span>suli</span><span>telo</span></p>
+                <p class="answer"></p>
+                <button type="button" class="reset">Réinitialiser</button>
+                <p class="correct"><span>nasin</span><span>telo</span><span>li</span><span>suli</span><span>seme</span></p> 
+                </div>
+
+                <hr>
+                <div>
+                <p>J'aime les chats.</p>
+                <p class="words"><span>la</span><span>li</span><span>mi</span><span>pilin</span><span>pona</span><span>soweli</span><span>suwi</span></p>
+                <p class="answer"></p>
+                <button type="button" class="reset">Réinitialiser</button>
+                <p class="correct"><span>pilin</span><span>mi</span><span>la</span><span>soweli</span><span>suwi</span><span>li</span><span>pona</span></p> 
+                </div>
+
+                <hr>
+                <button type="button" class="result">Résultats</button>
+            </section>
+
+            <!-- page de l'activité 3 -->
+            <section id="a3">
+                <h1>Activité 3</h1>
+
+                <h3>Écrivez le mot correspondant à la définition.</h3>
+                </br>
+
+                <p>insecte, araignée, petite créature rampante: <input type="text" name="pipi"></p>
+                <p>image, photo, représentation, symbole, écriture: <input type="text" name="sitelen"></p>
+                <p>(nombre) deux; séparer, diviser, couper: <input type="text" name="tu"></p>
+                <p>oiseau, créature volante, créature ailée: <input type="text" name="waso"></p>
+                <p>étrange, bizarre, anormal; saoul, intoxiqué: <input type="text" name="nasa"></p>
+                <button type="button">Résultats</button>
+            </section>
+
+            <!-- page du bilan -->
+            <!-- les résultats s'affichent quand les activités sont complétés -->
+            <section id="bilan">
+                <h1>Bilan</h1>
+
+                <table>
+                    <tr>
+                        <th>Activité</th>
+                        <th>Réponses justes</th>
+                        <th>Réponses fausses</th>
+                        <th>Total</th>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td id="true1"></td>
+                        <td id="false1"></td>
+                        <td id="total1"></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td id="true2"></td>
+                        <td id="false2"></td>
+                        <td id="total2"></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td id="true3"></td>
+                        <td id="false3"></td>
+                        <td id="total3"></td>
+                    </tr>
+                    <tr>
+                        <td>Total</td>
+                        <td id="truetotal"></td>
+                        <td id="falsetotal"></td>
+                        <td id="totaltotal"></td>
+                    </tr>
+                </table>
+
+            </section>
+
+            <!-- page du lexique -->
+            <section id="lexique">
+                <h1>Lexique</h1>
+
+                <p>Définitions traduites de <a target="_blank" href="https://www.nimi.li">nimi.li</a>.</p>
+                <table>
+                    <tr>
+                        <th>Toki Pona</th>
+                        <th>Sitelen Pona</th>
+                        <th>Définition</th>
+                    </tr>
+                    <tr>
+                        <td>a</td>
+                        <td><img src="img/sp/a.svg"/></td>
+                        <td>(interjection) ah, oh, wow; (particule) placé après un mot pour accentuer ou de l'émotion</td>
+                    </tr>
+                    <tr>
+                        <td>ala</td>
+                        <td><img src="img/sp/ala.svg"/></td>
+                        <td>non, rien, pas; (particule) rend un mot ou une phrase négative; (particule) forme une question oui/non; (nombre) zéro</td>
+                    </tr>
+                    <tr>
+                        <td>alasa</td>
+                        <td><img src="img/sp/alasa.svg"/></td>
+                        <td>chasse, chasser, chercher; (préverbe) essayer de</td>
+                    </tr>
+                    <tr>
+                        <td>ale</td>
+                        <td><img src="img/sp/ale.svg"/></td>
+                        <td>tout, tous, entier, univers; (nombre) cent</td>
+                    </tr>
+                    <tr>
+                        <td>anpa</td>
+                        <td><img src="img/sp/anpa.svg"/></td>
+                        <td>dessous, en dessous, bas; vaincu, humble</td>
+                    </tr>
+                    <tr>
+                        <td>ante</td>
+                        <td><img src="img/sp/ante.svg"/></td>
+                        <td>différent, modifié; modifier, changer; autre; différence</td>
+                    </tr>
+                    <tr>
+                        <td>anu</td>
+                        <td><img src="img/sp/anu.svg"/></td>
+                        <td>(particule) sépare plusieurs possibilités, ou</td>
+                    </tr>
+                    <tr>
+                        <td>awen</td>
+                        <td><img src="img/sp/awen.svg"/></td>
+                        <td>rester, attendre; protéger; (préverbe) continuer à</td>
+                    </tr>
+                    <tr>
+                        <td>e</td>
+                        <td><img src="img/sp/e.svg"/></td>
+                        <td>(particule) marque un objet direct</td>
+                    </tr>
+                    <tr>
+                        <td>en</td>
+                        <td><img src="img/sp/en.svg"/></td>
+                        <td>(particule) sépare plusieurs sujets</td>
+                    </tr>
+                    <tr>
+                        <td>esun</td>
+                        <td><img src="img/sp/esun.svg"/></td>
+                        <td>échanger, acheter, vendre; magasin, marché, lieu de commerce</td>
+                    </tr>
+                    <tr>
+                        <td>ijo</td>
+                        <td><img src="img/sp/ijo.svg"/></td>
+                        <td>chose, objet, entité, matière, phénomène</td>
+                    </tr>
+                    <tr>
+                        <td>ike</td>
+                        <td><img src="img/sp/ike.svg"/></td>
+                        <td>qualité négative: mauvais, dangereux, inutile, dérangeante</td>
+                    </tr>
+                    <tr>
+                        <td>ilo</td>
+                        <td><img src="img/sp/ilo.svg"/></td>
+                        <td>outil, machine</td>
+                    </tr>
+                    <tr>
+                        <td>insa</td>
+                        <td><img src="img/sp/insa.svg"/></td>
+                        <td>intérieur, dedans; centre, milieu</td>
+                    </tr>
+                    <tr>
+                        <td>jaki</td>
+                        <td><img src="img/sp/jaki.svg"/></td>
+                        <td>dégoutant, sale, toxique, pourri</td>
+                    </tr>
+                    <tr>
+                        <td>jan</td>
+                        <td><img src="img/sp/jan.svg"/></td>
+                        <td>personne, humain, quelqu'un</td>
+                    </tr>
+                    <tr>
+                        <td>jelo</td>
+                        <td><img src="img/sp/jelo.svg"/></td>
+                        <td>jaune, doré</td>
+                    </tr>
+                    <tr>
+                        <td>jo</td>
+                        <td><img src="img/sp/jo.svg"/></td>
+                        <td>posséder, avoir, tenir, contenir</td>
+                    </tr>
+                    <tr>
+                        <td>kala</td>
+                        <td><img src="img/sp/kala.svg"/></td>
+                        <td>poisson, animal marin</td>
+                    </tr>
+                    <tr>
+                        <td>kalama</td>
+                        <td><img src="img/sp/kalama.svg"/></td>
+                        <td>faire du bruit; bruit (chant, orage, rire, applaudissement...)</td>
+                    </tr>
+                    <tr>
+                        <td>kama</td>
+                        <td><img src="img/sp/kama.svg"/></td>
+                        <td>futur, qui arrive; (préverbe) devenir, arriver à</td>
+                    </tr>
+                    <tr>
+                        <td>kasi</td>
+                        <td><img src="img/sp/kasi.svg"/></td>
+                        <td>plante, végétal, végétation, herbe, feuille</td>
+                    </tr>
+                    <tr>
+                        <td>ken</td>
+                        <td><img src="img/sp/ken.svg"/></td>
+                        <td>pouvoir, capable, permission, capacité; possibilité, peut-être; autoriser, rendre capable; (preverb) être capable de</td>
+                    </tr>
+                    <tr>
+                        <td>kepeken</td>
+                        <td><img src="img/sp/kepeken.svg"/></td>
+                        <td>(préposition) en utilisant, à l'aide de</td>
+                    </tr>
+                    <tr>
+                        <td>kijetesantakalu</td>
+                        <td><img src="img/sp/kijetesantakalu.svg"/></td>
+                        <td>raton-laveur, kinkajou, mustélidé, procyonidé</td>
+                    </tr>
+                    <tr>
+                        <td>kili</td>
+                        <td><img src="img/sp/kili.svg"/></td>
+                        <td>fruit, légume, champignon</td>
+                    </tr>
+                    <tr>
+                        <td>kin</td>
+                        <td><img src="img/sp/kin.svg"/></td>
+                        <td>(particule) aussi</td>
+                    </tr>
+                    <tr>
+                        <td>kipisi</td>
+                        <td><img src="img/sp/kipisi.svg"/></td>
+                        <td>diviser, couper; partie, morceau; pointu, aiguisé</td>
+                    </tr>
+                    <tr>
+                        <td>kiwen</td>
+                        <td><img src="img/sp/kiwen.svg"/></td>
+                        <td>objet dur: métal, caillou, bois</td>
+                    </tr>
+                    <tr>
+                        <td>ko</td>
+                        <td><img src="img/sp/ko.svg"/></td>
+                        <td>semi-solide: pâte, poudre, sable, argile; mou, moulable; collant</td>
+                    </tr>
+                    <tr>
+                        <td>kon</td>
+                        <td><img src="img/sp/kon.svg"/></td>
+                        <td>air, souffle, vent; essence, esprit, âme, fantôme; agent non-visible</td>
+                    </tr>
+                    <tr>
+                        <td>kule</td>
+                        <td><img src="img/sp/kule.svg"/></td>
+                        <td>couleur, pigment; catégorie, genre, saveur; coloré, divers</td>
+                    </tr>
+                    <tr>
+                        <td>kulupu</td>
+                        <td><img src="img/sp/kulupu.svg"/></td>
+                        <td>groupe, communauté, société, entreprise, nation, collection, foule</td>
+                    </tr>
+                    <tr>
+                        <td>kute</td>
+                        <td><img src="img/sp/kute.svg"/></td>
+                        <td>oreille, organe qui entend; écouter, entendre, obéir</td>
+                    </tr>
+                    <tr>
+                        <td>la</td>
+                        <td><img src="img/sp/la.svg"/></td>
+                        <td>(particule) marque le contexte</td>
+                    </tr>
+                    <tr>
+                        <td>lape</td>
+                        <td><img src="img/sp/lape.svg"/></td>
+                        <td>dormir, se reposer, faire une pause</td>
+                    </tr>
+                    <tr>
+                        <td>laso</td>
+                        <td><img src="img/sp/laso.svg"/></td>
+                        <td>turquoise, bleu, vert, cyan</td>
+                    </tr>
+                    <tr>
+                        <td>lawa</td>
+                        <td><img src="img/sp/lawa.svg"/></td>
+                        <td>tête, cerveau; contrôler, guider; gouvernement, leader; règle, loi</td>
+                    </tr>
+                    <tr>
+                        <td>leko</td>
+                        <td><img src="img/sp/leko.svg"/></td>
+                        <td>carré, cube, bloc, objet carré: brique, escalier</td>
+                    </tr>
+                    <tr>
+                        <td>len</td>
+                        <td><img src="img/sp/len.svg"/></td>
+                        <td>vêtement, textile, tissu; recouvert, caché, secret, privé</td>
+                    </tr>
+                    <tr>
+                        <td>lete</td>
+                        <td><img src="img/sp/lete.svg"/></td>
+                        <td>froid, glacé, frais; geler; cru, pas cuit</td>
+                    </tr>
+                    <tr>
+                        <td>li</td>
+                        <td><img src="img/sp/li.svg"/></td>
+                        <td>(particule) marque un verbe indicatif</td>
+                    </tr>
+                    <tr>
+                        <td>lili</td>
+                        <td><img src="img/sp/lili.svg"/></td>
+                        <td>petit, jeune; peu; partie, morceau, pièce</td>
+                    </tr>
+                    <tr>
+                        <td>linja</td>
+                        <td><img src="img/sp/linja.svg"/></td>
+                        <td>chose longue et flexible: corde, laine, cheveu, ligne</td>
+                    </tr>
+                    <tr>
+                        <td>lipu</td>
+                        <td><img src="img/sp/lipu.svg"/></td>
+                        <td>objet plat et souple: papier, carte, feuille; document ou texte: livre, site internet</td>
+                    </tr>
+                    <tr>
+                        <td>loje</td>
+                        <td><img src="img/sp/loje.svg"/></td>
+                        <td>rouge, rose, magenta</td>
+                    </tr>
+                    <tr>
+                        <td>lon</td>
+                        <td><img src="img/sp/lon.svg"/></td>
+                        <td>existant, présent, vrai, réel; (préposition) localisé à, dans, pendant</td>
+                    </tr>
+                    <tr>
+                        <td>luka</td>
+                        <td><img src="img/sp/luka.svg"/></td>
+                        <td>main, bras, membre tactile, membre qui attrape; attraper, interagir avec, toucher; (nombre) cinq</td>
+                    </tr>
+                    <tr>
+                        <td>lukin</td>
+                        <td><img src="img/sp/lukin.svg"/></td>
+                        <td>voir, regarder, examiner, lire; visuel; oeil, organe qui voit; (préverbe) essayer de</td>
+                    </tr>
+                    <tr>
+                        <td>lupa</td>
+                        <td><img src="img/sp/lupa.svg"/></td>
+                        <td>trou, gouffre cave, encadrement de porte, fenêtre, portail</td>
+                    </tr>
+                    <tr>
+                        <td>ma</td>
+                        <td><img src="img/sp/ma.svg"/></td>
+                        <td>terre, terreau; pays, territoire, monde; extérieur</td>
+                    </tr>
+                    <tr>
+                        <td>mama</td>
+                        <td><img src="img/sp/mama.svg"/></td>
+                        <td>parent, ancêtre; créateur; gardien</td>
+                    </tr>
+                    <tr>
+                        <td>mani</td>
+                        <td><img src="img/sp/mani.svg"/></td>
+                        <td>monnaie; chose de valeur: or, investissement, bétail</td>
+                    </tr>
+                    <tr>
+                        <td>meli</td>
+                        <td><img src="img/sp/meli.svg"/></td>
+                        <td>femme, féminin, petite-amie</td>
+                    </tr>
+                    <tr>
+                        <td>mi</td>
+                        <td><img src="img/sp/mi.svg"/></td>
+                        <td>(pronom) je, moi, nous</td>
+                    </tr>
+                    <tr>
+                        <td>mije</td>
+                        <td><img src="img/sp/mije.svg"/></td>
+                        <td>homme, masculin, mari, petit-ami</td>
+                    </tr>
+                    <tr>
+                        <td>misikeke</td>
+                        <td><img src="img/sp/misikeke.svg"/></td>
+                        <td>objet ou pratique médicale: ordonnance, médicament, thérapie</td>
+                    </tr>
+                    <tr>
+                        <td>moku</td>
+                        <td><img src="img/sp/moku.svg"/></td>
+                        <td>manger, boire, consommer, ingérer, digérer; nourriture, chose qui s'ingère</td>
+                    </tr>
+                    <tr>
+                        <td>monsi</td>
+                        <td><img src="img/sp/monsi.svg"/></td>
+                        <td>dos, derrière</td>
+                    </tr>
+                    <tr>
+                        <td>monsuta</td>
+                        <td><img src="img/sp/monsuta.svg"/></td>
+                        <td>peur, anxiété, nervosité; effrayant; chose qui fait peur: prédateur, danger</td>
+                    </tr>
+                    <tr>
+                        <td>mu</td>
+                        <td><img src="img/sp/mu.svg"/></td>
+                        <td>onomatopée, bruit d'animaux ou de communication</td>
+                    </tr>
+                    <tr>
+                        <td>mun</td>
+                        <td><img src="img/sp/mun.svg"/></td>
+                        <td>lune, étoile, objet céleste</td>
+                    </tr>
+                    <tr>
+                        <td>musi</td>
+                        <td><img src="img/sp/musi.svg"/></td>
+                        <td>jeu, art, jouer, amusant, intéressant, comique, marrant</td>
+                    </tr>
+                    <tr>
+                        <td>mute</td>
+                        <td><img src="img/sp/mute.svg"/></td>
+                        <td>beaucoup, plusieurs, très; quantité; (nombre) vingt</td>
+                    </tr>
+                    <tr>
+                        <td>n</td>
+                        <td><img src="img/sp/n.svg"/></td>
+                        <td>(interjection) hm, euh, indique une pause ou de la réflection</td>
+                    </tr>
+                    <tr>
+                        <td>namako</td>
+                        <td><img src="img/sp/namako.svg"/></td>
+                        <td>épice, décoration; additionel, extra</td>
+                    </tr>
+                    <tr>
+                        <td>nanpa</td>
+                        <td><img src="img/sp/nanpa.svg"/></td>
+                        <td>nombre; (particule) nombre ordinal</td>
+                    </tr>
+                    <tr>
+                        <td>nasa</td>
+                        <td><img src="img/sp/nasa.svg"/></td>
+                        <td>étrange, bizarre, anormal; saoul, intoxiqué</td>
+                    </tr>
+                    <tr>
+                        <td>nasin</td>
+                        <td><img src="img/sp/nasin.svg"/></td>
+                        <td>méthode, doctrine, tradition; route, chemin</td>
+                    </tr>
+                    <tr>
+                        <td>nena</td>
+                        <td><img src="img/sp/nena.svg"/></td>
+                        <td>protubérance: monticule, colline, bouton, nez</td>
+                    </tr>
+                    <tr>
+                        <td>ni</td>
+                        <td><img src="img/sp/ni.svg"/></td>
+                        <td>ça, ceci, cela, ceux-ci, ceux-la</td>
+                    </tr>
+                    <tr>
+                        <td>nimi</td>
+                        <td><img src="img/sp/nimi.svg"/></td>
+                        <td>mot, nom</td>
+                    </tr>
+                    <tr>
+                        <td>noka</td>
+                        <td><img src="img/sp/noka.svg"/></td>
+                        <td>pied, jambe, membre de locomotion, racines</td>
+                    </tr>
+                    <tr>
+                        <td>o</td>
+                        <td><img src="img/sp/o.svg"/></td>
+                        <td>(particule) marque un vocatif, marque un impératif, devoir</td>
+                    </tr>
+                    <tr>
+                        <td>olin</td>
+                        <td><img src="img/sp/olin.svg"/></td>
+                        <td>avoir un fort lien émotionel: affection, appréciation, compassion, respect; relation platonique, romantique ou familiale</td>
+                    </tr>
+                    <tr>
+                        <td>ona</td>
+                        <td><img src="img/sp/ona.svg"/></td>
+                        <td>(pronom)il, elle, ils, elles, eux</td>
+                    </tr>
+                    <tr>
+                        <td>open</td>
+                        <td><img src="img/sp/open.svg"/></td>
+                        <td>commencer, débuter, ouvrir, démarrer; début</td>
+                    </tr>
+                    <tr>
+                        <td>pakala</td>
+                        <td><img src="img/sp/pakala.svg"/></td>
+                        <td>cassé, abimé; erreur</td>
+                    </tr>
+                    <tr>
+                        <td>pali</td>
+                        <td><img src="img/sp/pali.svg"/></td>
+                        <td>travail, activité; créer, construire</td>
+                    </tr>
+                    <tr>
+                        <td>palisa</td>
+                        <td><img src="img/sp/palisa.svg"/></td>
+                        <td>chose longue et dure: branche, mât, poteau, baton</td>
+                    </tr>
+                    <tr>
+                        <td>pan</td>
+                        <td><img src="img/sp/pan.svg"/></td>
+                        <td>grain, féculent, nourriture de boulangerie: pain, pâtes, nouille, riz, porridge</td>
+                    </tr>
+                    <tr>
+                        <td>pana</td>
+                        <td><img src="img/sp/pana.svg"/></td>
+                        <td>donner, envoyer, mettre, émettre</td>
+                    </tr>
+                    <tr>
+                        <td>pi</td>
+                        <td><img src="img/sp/pi.svg"/></td>
+                        <td>(particule) regroupe les mots suivants en un seul modificateur du mot précédant</td>
+                    </tr>
+                    <tr>
+                        <td>pilin</td>
+                        <td><img src="img/sp/pilin.svg"/></td>
+                        <td>expérience: émotion, ressenti, touché; coeur (physique ou émotionel)</td>
+                    </tr>
+                    <tr>
+                        <td>pimeja</td>
+                        <td><img src="img/sp/pimeja.svg"/></td>
+                        <td>sombre, pas éclairé; couleur sombre: noir, marron, violet</td>
+                    </tr>
+                    <tr>
+                        <td>pini</td>
+                        <td><img src="img/sp/pini.svg"/></td>
+                        <td>arrêter, empêcher; fermer, éteindre; fini, passé; fin, bord, conclusion</td>
+                    </tr>
+                    <tr>
+                        <td>pipi</td>
+                        <td><img src="img/sp/pipi.svg"/></td>
+                        <td>insecte, araignée, petite créature rampante</td>
+                    </tr>
+                    <tr>
+                        <td>poka</td>
+                        <td><img src="img/sp/poka.svg"/></td>
+                        <td>côté, zone proche, les environs</td>
+                    </tr>
+                    <tr>
+                        <td>poki</td>
+                        <td><img src="img/sp/poki.svg"/></td>
+                        <td>récipient: sac, bol, boîte, tasse, tiroir, placard</td>
+                    </tr>
+                    <tr>
+                        <td>pona</td>
+                        <td><img src="img/sp/pona.svg"/></td>
+                        <td>qualité positive: bien, bon, utile, amical, apaisant</td>
+                    </tr>
+                    <tr>
+                        <td>sama</td>
+                        <td><img src="img/sp/sama.svg"/></td>
+                        <td>pareil, similaire; camarade, semblable; (préposition) pareil que, similaire à</td>
+                    </tr>
+                    <tr>
+                        <td>seli</td>
+                        <td><img src="img/sp/seli.svg"/></td>
+                        <td>chaud; chaleur, feu, flamme; brûler</td>
+                    </tr>
+                    <tr>
+                        <td>selo</td>
+                        <td><img src="img/sp/selo.svg"/></td>
+                        <td>couche externe: peau, écorce, coquille; forme externe, limite</td>
+                    </tr>
+                    <tr>
+                        <td>seme</td>
+                        <td><img src="img/sp/seme.svg"/></td>
+                        <td>(particule) indique une question; qui, quoi, quand</td>
+                    </tr>
+                    <tr>
+                        <td>sewi</td>
+                        <td><img src="img/sp/sewi.svg"/></td>
+                        <td>en haut, dessus, au dessus, ciel; divin, sacré, supernaturel; super, excellent, inspirant</td>
+                    </tr>
+                    <tr>
+                        <td>sijelo</td>
+                        <td><img src="img/sp/sijelo.svg"/></td>
+                        <td>corps, forme, état physique, torse, substance</td>
+                    </tr>
+                    <tr>
+                        <td>sike</td>
+                        <td><img src="img/sp/sike.svg"/></td>
+                        <td>cercle, sphère, spirale, objet rond: balle, roue; chose qui se répète: cycle, orbite</td>
+                    </tr>
+                    <tr>
+                        <td>sin</td>
+                        <td><img src="img/sp/sin.svg"/></td>
+                        <td>nouveau, récent; répéter, refaire</td>
+                    </tr>
+                    <tr>
+                        <td>sina</td>
+                        <td><img src="img/sp/sina.svg"/></td>
+                        <td>(pronom) tu, vous</td>
+                    </tr>
+                    <tr>
+                        <td>sinpin</td>
+                        <td><img src="img/sp/sinpin.svg"/></td>
+                        <td>surface verticale: mur, tableau; zone devant; face</td>
+                    </tr>
+                    <tr>
+                        <td>sitelen</td>
+                        <td><img src="img/sp/sitelen.svg"/></td>
+                        <td>image, photo, représentation, symbole, écriture</td>
+                    </tr>
+                    <tr>
+                        <td>soko</td>
+                        <td><img src="img/sp/soko.svg"/></td>
+                        <td>champignon, mycète, lichen</td>
+                    </tr>
+                    <tr>
+                        <td>sona</td>
+                        <td><img src="img/sp/sona.svg"/></td>
+                        <td>connaissance, information, data; savoir, être doué; (préverbe) savoir faire</td>
+                    </tr>
+                    <tr>
+                        <td>soweli</td>
+                        <td><img src="img/sp/soweli.svg"/></td>
+                        <td>animal terrestre, créature avec de la fourrure</td>
+                    </tr>
+                    <tr>
+                        <td>suli</td>
+                        <td><img src="img/sp/suli.svg"/></td>
+                        <td>gros, grand, lourd, long, large; important</td>
+                    </tr>
+                    <tr>
+                        <td>suno</td>
+                        <td><img src="img/sp/suno.svg"/></td>
+                        <td>lumière, briller; soleil, source lumineuse; luminosité</td>
+                    </tr>
+                    <tr>
+                        <td>supa</td>
+                        <td><img src="img/sp/supa.svg"/></td>
+                        <td>surface plate horizontale: lit, sol, bureau, table, scène</td>
+                    </tr>
+                    <tr>
+                        <td>suwi</td>
+                        <td><img src="img/sp/suwi.svg"/></td>
+                        <td>doux; mignon, adorable</td>
+                    </tr>
+                    <tr>
+                        <td>tan</td>
+                        <td><img src="img/sp/tan.svg"/></td>
+                        <td>(préposition) depuis, à cause de; cause, origine</td>
+                    </tr>
+                    <tr>
+                        <td>taso</td>
+                        <td><img src="img/sp/taso.svg"/></td>
+                        <td>seulement, uniquement; (particule) marque une phrase comme contradictoire, mais, cependant</td>
+                    </tr>
+                    <tr>
+                        <td>tawa</td>
+                        <td><img src="img/sp/tawa.svg"/></td>
+                        <td>mouvement: marcher, voler, voyager; (préposition) vers, pour, selon</td>
+                    </tr>
+                    <tr>
+                        <td>telo</td>
+                        <td><img src="img/sp/telo.svg"/></td>
+                        <td>liquides: eau, soda, lave, soupe, huile, encre</td>
+                    </tr>
+                    <tr>
+                        <td>tenpo</td>
+                        <td><img src="img/sp/tenpo.svg"/></td>
+                        <td>temps, évènement, situation, moment, période, durée</td>
+                    </tr>
+                    <tr>
+                        <td>toki</td>
+                        <td><img src="img/sp/toki.svg"/></td>
+                        <td>communiquer, parler, penser; conversation, histoire; langage, langue</td>
+                    </tr>
+                    <tr>
+                        <td>tomo</td>
+                        <td><img src="img/sp/tomo.svg"/></td>
+                        <td>espace intérieur, refuge: pièce, immeuble, maison, tente, cabane</td>
+                    </tr>
+                    <tr>
+                        <td>tonsi</td>
+                        <td><img src="img/sp/tonsi.svg"/></td>
+                        <td>non-binaire, genderqueer, transgenre</td>
+                    </tr>
+                    <tr>
+                        <td>tu</td>
+                        <td><img src="img/sp/tu.svg"/></td>
+                        <td>(nombre) deux; séparer, diviser, couper</td>
+                    </tr>
+                    <tr>
+                        <td>unpa</td>
+                        <td><img src="img/sp/unpa.svg"/></td>
+                        <td>sexe, avoir une relation sexuelle avec</td>
+                    </tr>
+                    <tr>
+                        <td>uta</td>
+                        <td><img src="img/sp/uta.svg"/></td>
+                        <td>bouche, lèvre, gorge, orifice pour consommer</td>
+                    </tr>
+                    <tr>
+                        <td>utala</td>
+                        <td><img src="img/sp/utala.svg"/></td>
+                        <td>combattre, affronter; compétition, challenge; lutter, s'efforcer</td>
+                    </tr>
+                    <tr>
+                        <td>walo</td>
+                        <td><img src="img/sp/walo.svg"/></td>
+                        <td>blanc, pale, crème, gris clair</td>
+                    </tr>
+                    <tr>
+                        <td>wan</td>
+                        <td><img src="img/sp/wan.svg"/></td>
+                        <td>(nombre) un; singulier; combiner, unir, fusionner, mélanger</td>
+                    </tr>
+                    <tr>
+                        <td>waso</td>
+                        <td><img src="img/sp/waso.svg"/></td>
+                        <td>oiseau, créature volante, créature ailée</td>
+                    </tr>
+                    <tr>
+                        <td>wawa</td>
+                        <td><img src="img/sp/wawa.svg"/></td>
+                        <td>puissance, énergie, force; intense, confiant, puissant; incroyable, impressionnant</td>
+                    </tr>
+                    <tr>
+                        <td>weka</td>
+                        <td><img src="img/sp/weka.svg"/></td>
+                        <td>absent, distant, ailleurs; lieu reculé, enlever, se débarrasser de</td>
+                    </tr>
+                    <tr>
+                        <td>wile</td>
+                        <td><img src="img/sp/wile.svg"/></td>
+                        <td>vouloir, désirer, souhaiter, avoir besoin de; (préverbe) vouloir faire</td>
+                    </tr>
+                </table>
+
+            </section>
+
+            <!-- page de la grammaire -->
+            <section id="grammaire">
+                
+                <h1>Grammaire</h1>
+
+                <h2>Écriture et prononciation</h2>
+                <p>Le Toki Pona contient 9 consonnes (j, k, l, m, n, p, s, t, w) et 5 voyelles (a, e, i, o, u). Chaque lettre est prononcée comme son symbole en IPA. Par exemple, toki pona est prononcé /toki pona/. Cependant, cette prononciation n'est pas strict, comme il y a peu de lettres et avec des prononciations assez éloignés, on peut par exemple prononcer "p" comme /b/ sans ambiguité.</p>
+                <p>Il n'y a pas de majuscules en Toki Pona, même en début de phrase, les mots sont écrits en minuscules, sans capitale. Seuls les mots empreintés ont une capitale poil les différencier des mots de base.</p>
+
+                <hr>
+                <h2>Classe grammaticales des mots</h2>
+                <p>Mise à part certains mots qui ont des natures particulières, la plupart des mots peuvent être des verbes, des noms, des adjectives, etc. Par exemple, "toki" peut être traduit par "parler" ou "parole".</p>
+                <p>Il n'y a pas non plus de genre ou de nombre grammatical, "mi" peut être "je" ou "nous".</p>
+                <h3>Particules</h3>
+                <p>Les mots "en", "li", "e", "la", "pi", "o" et "anu" sont des particules, qui n'ont pas de signification sémantique, et sont donc toujours des particules.</p>
+
+                <hr>
+                <h2>Structure des phrases</h2>
+                <p>La phrase basique ressemble à "X li Y [e Z]", avec X le sujet, Y le prédicat (li marquant celui-ci), et Z l'objet direct (e marquant celui-ci). Par exemple, "soweli li moku e kili", "Un animal mange un fruit".</p>
+                <p>Exception: Lorsque le sujet est "mi" ou "sina" précisément, "li" est enlevé de la phrase. On dit donc "mi moku e kili" ou "sina moku e kili".</p>
+                <hr>
+                <h2>Modificateurs</h2>
+                <p>Avec un lexique aussi petit, chaque mot a un espace sémantique large. Pour être plus précis, on ajoute des adjectifs ou des adverbes. Ces modificateurs s'ajoute après le mot principal. Par exemple, "tomo tawa" est souvent utilisé pour dire "voiture". Le mot principal est "tomo" (maison, bâtiment), qui est modifié par "tawa" (qui se déplace). "tomo tawa" est donc un bâtiment qui se déplace.</p>
+                <p>Si on a plusieurs modificateurs, ils modifient tous le mot principal. Par exemple, "waso loje walo" est "un oiseau rouge et blanc". Pour qu'un mot modifie un modificateur, on utilise "pi". Par exemple, dans "waso pi loje walo", walo modifie loje et loje modifie waso, donnant "un oiseau rose".</p>
+
+
+                
+            </section>
+
+        </main>
+    </body>
+</html>
