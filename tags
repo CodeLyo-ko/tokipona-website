@@ -102,6 +102,7 @@ CLASS	jquery-4.0.0.js	/^		CLASS: function( className, context ) {$/;"	m	property
 CLASS	jquery-4.0.0.js	/^	CLASS: new RegExp( "^\\\\.(" + identifier + ")" ),$/;"	p	variable:anonymousObjectfe55c20d0d05
 Classe grammaticales des mots	index.html	/^                <h2>Classe grammaticales des mots<\/h2>$/;"	i
 Cliquez sur le glyphe en Sitelen Pona correspondant au mot en Toki Pona.	index.html	/^                <h3>Cliquez sur le glyphe en Sitelen Pona correspondant au mot en Toki Pona.<\/h/;"	j
+Contexte (la)	index.html	/^                <h2>Contexte (la)<\/h2>$/;"	i
 DOMEval	jquery-4.0.0.js	/^function DOMEval( code, node, doc ) {$/;"	c	function:anonymousFunctionfe55c20d0200
 Data	jquery-4.0.0.js	/^function Data() {$/;"	c
 Deferred	jquery-4.0.0.js	/^	Deferred: function( func ) {$/;"	m	variable:anonymousObjectfe55c20d5105
@@ -113,12 +114,18 @@ ID	jquery-4.0.0.js	/^		ID: function( id ) {$/;"	m	property:anonymousObjectfe55c2
 ID	jquery-4.0.0.js	/^		ID: function( id, context ) {$/;"	m	property:anonymousObjectfe55c20d2605.find
 ID	jquery-4.0.0.js	/^	ID: new RegExp( "^#(" + identifier + ")" ),$/;"	p	variable:anonymousObjectfe55c20d0d05
 Identity	jquery-4.0.0.js	/^function Identity( v ) {$/;"	c
+Impératif et vocatif (o)	index.html	/^                <h2>Impératif et vocatif (o)<\/h2>$/;"	i
 Lexique	index.html	/^                <h1>Lexique<\/h1>$/;"	h
 Modificateurs	index.html	/^                <h2>Modificateurs<\/h2>$/;"	i
+Nombres	index.html	/^                <h2>Nombres<\/h2>$/;"	i
+Négation	index.html	/^                <h2>Négation<\/h2>$/;"	i
 PSEUDO	jquery-4.0.0.js	/^		PSEUDO: function( pseudo, argument ) {$/;"	m	property:anonymousObjectfe55c20d2605.filter
 PSEUDO	jquery-4.0.0.js	/^	PSEUDO: function( match ) {$/;"	m	variable:anonymousObjectfe55c20d1105
 PSEUDO	jquery-4.0.0.js	/^	PSEUDO: new RegExp( "^" + pseudos ),$/;"	p	variable:anonymousObjectfe55c20d0d05
 Particules	index.html	/^                <h3>Particules<\/h3>$/;"	j
+Prépositions	index.html	/^                <h2>Prépositions<\/h2>$/;"	i
+Préverbes	index.html	/^                <h2>Préverbes<\/h2>$/;"	i
+Questions	index.html	/^                <h2>Questions<\/h2>$/;"	i
 Remettez les mots dans le bon ordre pour former la phrase correspondante à la traduction.	index.html	/^                <h3>Remettez les mots dans le bon ordre pour former la phrase correspondante à /;"	j
 Structure des phrases	index.html	/^                <h2>Structure des phrases<\/h2>$/;"	i
 Systèmes d'écritures	index.html	/^                <h2>Systèmes d'écritures<\/h2>$/;"	i
@@ -130,6 +137,7 @@ Toki Pona	index.html	/^                <h1>Toki Pona <\/h1>$/;"	h
 Toki Pona	index.html	/^        <title>Toki Pona<\/title>$/;"	j
 Tween	jquery-4.0.0.js	/^function Tween( elem, options, prop, end, easing ) {$/;"	c
 Width	jquery-4.0.0.js	/^jQuery.each( { Height: "height", Width: "width" }, function( name, type ) {$/;"	p	variable:anonymousObjectfe55c20d14c05
+X ala X	index.html	/^                <h3>X ala X<\/h3>$/;"	j
 \x20	jquery-4.0.0.js	/^		" ": { dir: "parentNode" },$/;"	p	property:anonymousObjectfe55c20d2605.relative
 _data	jquery-4.0.0.js	/^	_data: function( elem, name, data ) {$/;"	m	variable:anonymousObjectfe55c20d6d05
 _default	jquery-4.0.0.js	/^		_default: function( event ) {$/;"	m	property:jQuery.event.special
@@ -467,6 +475,7 @@ anonymousObjectfe55c20dfa05	jquery-4.0.0.js	/^jQuery.extend( jQuery.event, {$/;"
 anonymousObjectfe55c20dfb05	jquery-4.0.0.js	/^			{$/;"	v	method:anonymousObjectfe55c20dfa05.simulate
 anonymousObjectfe55c20dfc05	jquery-4.0.0.js	/^jQuery.fn.extend( {$/;"	v
 anonymousObjectfe55c20dfe05	jquery-4.0.0.js	/^var nonce = { guid: Date.now() };$/;"	v
+anu seme	index.html	/^                <h3>anu seme<\/h3>$/;"	j
 append	jquery-4.0.0.js	/^	append: function() {$/;"	m	variable:anonymousObjectfe55c20da005
 appendTo	jquery-4.0.0.js	/^	appendTo: "append",$/;"	p	variable:anonymousObjectfe55c20daa05
 async	jquery-4.0.0.js	/^		async: false,$/;"	p	variable:anonymousObjectfe55c20d11b05
@@ -1070,6 +1079,7 @@ select	jquery-4.0.0.js	/^function select( selector, context, results, seed ) {$/
 selected	jquery-4.0.0.js	/^		selected: function( elem ) {$/;"	m	property:anonymousObjectfe55c20d2605.pseudos
 selector	jquery-4.0.0.js	/^				selector: selector,$/;"	p	variable:anonymousObjectfe55c20d8b05.add.anonymousObjectfe55c20d8c05
 selectorError	jquery-4.0.0.js	/^function selectorError( msg ) {$/;"	f
+seme	index.html	/^                <h3>seme<\/h3>$/;"	j
 serialize	jquery-4.0.0.js	/^	serialize: function() {$/;"	m	variable:anonymousObjectfe55c20d10805
 serializeArray	jquery-4.0.0.js	/^	serializeArray: function() {$/;"	m	variable:anonymousObjectfe55c20d10805
 set	jquery-4.0.0.js	/^			set: function( elem, value ) {$/;"	m	property:anonymousObjectfe55c20df505.valHooks.select
